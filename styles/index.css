@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: "Museo Sans Cyrl", sans-serif;
+    color: #333333;
+}
+
+@font-face {
+    src: url("../fonts/MuseoSansCyrl-500.ttf");
+    font-family: "Museo Sans Cyrl";
+}
+
+@font-face {
+    src: url("../fonts/MuseoSansCyrl-700.ttf");
+    font-family: "Museo Sans Cyrl Bold";
+}
+
+.header {
+    padding: 42px 0 40px;
+    border-bottom: 1px solid #DCDCF3;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main {
+    padding-top: 190px;
+    padding-bottom: 231px;
+}
+
+.main .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-content {
+    max-width: 588px;
+}
+
+.big-title {
+    font-family: "Museo Sans Cyrt", serif;
+    font-size: 54px;
+    Line-height: 65px;
+}
+
+.big-title span {
+    color: #6933DC;
+}
+
+.main-description {
+    margin-top: 40px;
+    font-size: 20px;
+    Line-height: 24px;
+    color: #333333;
+    max-width: 486px;
+}
+
+.main-button {
+    margin-top: 60px;
+}
+
+.button {
+    padding: 14px 35px;
+    background: #6933DC;
+    border-radius: 6px;
+    font-size: 17px;
+    Line-height: 20px;
+    color: #FFFFFF;
+    border: 0;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #32098a;
+}
+
+.footer {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 13px;
+    Line-height: 16px;
+    color: #DCDCF3;
+}
+
+
